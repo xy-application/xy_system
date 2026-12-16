@@ -1,23 +1,23 @@
 {
-  "name": "系统与软件进程管理 (System & Process)",
-  "description": "提供启动与关闭软件、读写剪贴板、检测系统运行状态、高精度延时等待与电脑关机休眠等功能",
+  "name": "系統與軟體行程管理 (System & Process)",
+  "description": "提供啟動與關閉軟體、讀寫剪貼簿、檢測系統運行狀態、高精度延時等待與電腦關機休眠等功能",
   "group": "系統操作",
   "actions": {
     "ClipboardValue": {
       "display_name": "剪貼簿內容 (ClipboardValue)",
-      "description": "读取系统剪贴板中的文字内容，或将新文字写入剪贴板"
+      "description": "讀取系統剪貼簿中的文字內容，或將新文字寫入剪貼簿"
     },
     "ExecuteCommand": {
       "display_name": "執行命令並獲取輸出 (ExecuteCommand)",
-      "description": "同步运行 CMD / PowerShell / Shell 命令行脚本并高精度捕获输出字符串与退出代码"
+      "description": "同步運行 CMD / PowerShell / Shell 命令列指令碼並高精度捕獲輸出字串與結束代碼"
     },
     "ExistProcess": {
       "display_name": "行程是否存在 (ExistProcess)",
-      "description": "检查指定的应用程序或进程当前是否正在系统后台运行"
+      "description": "檢查指定的應用程式或處理程序目前是否正在系統背景運行"
     },
     "GetEnv": {
       "display_name": "獲取環境變數 (GetEnv)",
-      "description": "获取当前进程、用户或系统级的环境变量数值"
+      "description": "獲取目前處理程序、使用者或系統級的環境變數數值"
     },
     "GetProcesses": {
       "display_name": "獲取處理程序清單 (GetProcesses)",
@@ -25,15 +25,15 @@
     },
     "GetSystemInfo": {
       "display_name": "獲取系統與硬體資訊 (GetSystemInfo)",
-      "description": "获取计算机 CPU 核心数、内存可用空间、主机名及操作系统版本等指标"
+      "description": "獲取電腦 CPU 核心數、記憶體可用空間、主機名稱及作業系統版本等指標"
     },
     "KillProcess": {
       "display_name": "終止行程 (KillProcess)",
-      "description": "根据进程名称、路径或表达式结束指定的系统进程"
+      "description": "根據處理程序名稱、路徑或表達式結束指定的系統處理程序"
     },
     "LaunchFile": {
       "display_name": "開啟檔案/文件 (LaunchFile)",
-      "description": "使用操作系统默认关联程序打开指定的文档、表格、图片或脚本"
+      "description": "使用作業系統預設關聯程式開啟指定的檔案、試算表、圖片或指令碼"
     },
     "ManageLocalUser": {
       "display_name": "本地使用者管理 (ManageLocalUser)",
@@ -49,19 +49,19 @@
     },
     "OpenUrl": {
       "display_name": "開啟網址 (OpenUrl)",
-      "description": "使用操作系统默认浏览器打开指定的网页网址 URL"
+      "description": "使用作業系統預設瀏覽器開啟指定的網頁網址 URL"
     },
     "SetEnv": {
       "display_name": "設置環境變數 (SetEnv)",
-      "description": "设置当前进程、用户或系统级的环境变量数值"
+      "description": "設置目前處理程序、使用者或系統級的環境變數數值"
     },
     "StartProcess": {
       "display_name": "啟動應用程式/行程 (StartProcess)",
-      "description": "在后台创建并启动指定的独立操作系统进程或命令行任务"
+      "description": "在背景建立並啟動指定的獨立作業系統處理程序或命令列任務"
     },
     "SuspendSystem": {
       "display_name": "系統休眠 (SuspendSystem)",
-      "description": "控制计算机进入睡眠、休眠、锁屏、重启或关机状态"
+      "description": "控制電腦進入睡眠、休眠、鎖定螢幕、重啟或關機狀態"
     },
     "WaitForProcess": {
       "display_name": "等待處理程序狀態 (WaitForProcess)",

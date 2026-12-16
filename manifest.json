@@ -1,7 +1,7 @@
 {
   "plugin_id": "xy_system",
   "name": "系统与软件进程管理 (System & Process)",
-  "version": "0.53.0",
+  "version": "0.56.0",
   "group": "System",
   "group_icon": "⚙",
   "description": "提供启动与关闭软件、读写剪贴板、检测系统运行状态、高精度延时等待与电脑关机休眠等功能",
@@ -19,7 +19,10 @@
         "paste",
         "剪贴板",
         "复制",
-        "粘贴"
+        "粘贴",
+        "读取剪贴板",
+        "写入剪贴板",
+        "ClipboardValue"
       ],
       "fields": [
         {
@@ -33,7 +36,33 @@
           "description": "待写入文本，留空表示读取系统剪贴板"
         }
       ],
-      "output_type": "string"
+      "output_type": "string",
+      "aliases": [
+        "读取剪贴板",
+        "设置剪贴板",
+        "写入剪贴板",
+        "剪切板",
+        "复制粘贴",
+        "讀取剪貼簿",
+        "設置剪貼簿",
+        "寫入剪貼簿",
+        "複製貼上",
+        "read clipboard",
+        "write clipboard",
+        "set clipboard",
+        "get clipboard",
+        "copy paste",
+        "クリップボード取得",
+        "クリップボード設定",
+        "コピーペースト",
+        "클립보드 읽기",
+        "클립보드 쓰기",
+        "복사 붙여넣기",
+        "zwischenablage lesen",
+        "zwischenablage schreiben",
+        "lire le presse-papiers",
+        "écrire le presse-papiers"
+      ]
     },
     {
       "tag": "ExecuteCommand",
@@ -48,7 +77,11 @@
         "shell",
         "powershell",
         "exec",
-        "执行命令"
+        "执行命令",
+        "运行命令",
+        "获取命令输出",
+        "ExecuteCommand",
+        "run_cmd"
       ],
       "fields": [
         {
@@ -67,7 +100,8 @@
           "display_name": "Shell 解释器",
           "intrinsic_type": "Enum",
           "group": "命令行配置",
-          "default_type": "String",
+          "default_type": "Enum",
+          "enum_type": "ShellInterpreter",
           "default_value": "auto",
           "presets": [
             "auto",
@@ -113,7 +147,31 @@
           "description": "环境变量 (KEY=VALUE)"
         }
       ],
-      "output_type": "Mixed"
+      "output_type": "Mixed",
+      "aliases": [
+        "执行命令",
+        "运行命令",
+        "捕获命令输出",
+        "执行控制台命令",
+        "运行 Shell",
+        "執行命令",
+        "執行控制台命令",
+        "擷取命令輸出",
+        "execute command",
+        "run command",
+        "capture command output",
+        "run shell",
+        "コマンド実行",
+        "コマンド出力取得",
+        "シェル実行",
+        "명령어 실행",
+        "명령어 출력 캡처",
+        "셸 실행",
+        "befehl ausführen",
+        "befehlsausgabe erfassen",
+        "exécuter la commande",
+        "capturer la sortie de commande"
+      ]
     },
     {
       "tag": "ExistProcess",
@@ -127,7 +185,10 @@
         "exist",
         "check",
         "检测进程",
-        "判断进程"
+        "判断进程",
+        "进程是否存在",
+        "进程检查",
+        "exist_process"
       ],
       "fields": [
         {
@@ -145,7 +206,31 @@
           "description": "进程名称、路径或通配符表达式"
         }
       ],
-      "output_type": "bool"
+      "output_type": "bool",
+      "aliases": [
+        "判断进程是否存在",
+        "检查进程",
+        "进程是否存在",
+        "进程监控",
+        "檢查行程是否存在",
+        "行程檢查",
+        "行程監控",
+        "判斷行程",
+        "check process",
+        "process exists",
+        "is process running",
+        "detect process",
+        "プロセス存在確認",
+        "プロセス確認",
+        "プロセス監視",
+        "프로세스 확인",
+        "프로세스 실행 여부",
+        "프로세스 감시",
+        "prozess prüfen",
+        "prozess existiert",
+        "vérifier l'existence du processus",
+        "processus en cours"
+      ]
     },
     {
       "tag": "GetEnv",
@@ -158,7 +243,11 @@
         "env",
         "environment",
         "get",
-        "环境变量"
+        "环境变量",
+        "获取环境变量",
+        "读环境变量",
+        "GetEnv",
+        "get_env"
       ],
       "fields": [
         {
@@ -181,7 +270,8 @@
           "display_name": "作用域",
           "intrinsic_type": "Enum",
           "group": "变量配置",
-          "default_type": "String",
+          "default_type": "Enum",
+          "enum_type": "EnvScope",
           "default_value": "process",
           "presets": [
             "process",
@@ -191,7 +281,27 @@
           "description": "作用域"
         }
       ],
-      "output_type": "string"
+      "output_type": "string",
+      "aliases": [
+        "获取环境变量",
+        "读环境变量",
+        "查询环境变量",
+        "环境变量获取",
+        "獲取環境變數",
+        "讀取環境變數",
+        "查詢環境變數",
+        "get environment variable",
+        "get env",
+        "read env var",
+        "環境変数取得",
+        "環境変数リード",
+        "환경 변수 읽기",
+        "환경 변수 가져오기",
+        "umgebungsvariable abfragen",
+        "umgebungsvariable lesen",
+        "obtenir la variable d'environnement",
+        "lire la variable d'environnement"
+      ]
     },
     {
       "tag": "GetProcesses",
@@ -206,7 +316,10 @@
         "tasklist",
         "get_processes",
         "获取进程列表",
-        "枚举进程"
+        "枚举进程",
+        "查询进程",
+        "进程列表",
+        "processes"
       ],
       "fields": [
         {
@@ -224,7 +337,33 @@
           "description": "进程名称或通配符过滤（如 *chrome*，留空返回全部）"
         }
       ],
-      "output_type": "string"
+      "output_type": "string",
+      "aliases": [
+        "获取进程列表",
+        "枚举进程",
+        "查询所有进程",
+        "进程列表",
+        "获取正在运行的程序",
+        "取得行程清單",
+        "查詢處理程序",
+        "枚舉行程",
+        "獲取處理程序清單",
+        "get processes",
+        "list processes",
+        "query processes",
+        "tasklist",
+        "running processes",
+        "プロセス一覧取得",
+        "プロセス一覧",
+        "実行中プロセス",
+        "프로세스 목록 가져오기",
+        "실행 중인 프로세스",
+        "프로세스 조회",
+        "prozessliste abrufen",
+        "prozesse auflisten",
+        "obtenir la liste des processus",
+        "lister les processus"
+      ]
     },
     {
       "tag": "GetSystemInfo",
@@ -238,7 +377,10 @@
         "cpu",
         "memory",
         "hardware",
-        "系统信息"
+        "系统信息",
+        "获取系统信息",
+        "硬件信息",
+        "GetSystemInfo"
       ],
       "fields": [
         {
@@ -246,7 +388,8 @@
           "display_name": "分类",
           "intrinsic_type": "Enum",
           "group": "系统属性",
-          "default_type": "String",
+          "default_type": "Enum",
+          "enum_type": "SystemInfoCategory",
           "default_value": "all",
           "presets": [
             "all",
@@ -257,7 +400,30 @@
           "description": "查询分类"
         }
       ],
-      "output_type": "Mixed"
+      "output_type": "Mixed",
+      "aliases": [
+        "获取系统信息",
+        "系统信息",
+        "硬件信息",
+        "检测电脑配置",
+        "获取硬件指标",
+        "獲取系統資訊",
+        "系統資訊",
+        "硬體資訊",
+        "檢測電腦配備",
+        "get system info",
+        "system information",
+        "hardware info",
+        "check spec",
+        "システム情報取得",
+        "ハードウェア情報",
+        "시스템 정보 가져오기",
+        "하드웨어 정보",
+        "systeminformationen abfragen",
+        "hardware-infos",
+        "obtenir informations système",
+        "infos matériel"
+      ]
     },
     {
       "tag": "KillProcess",
@@ -273,7 +439,19 @@
         "终止进程",
         "结束进程",
         "taskkill",
-        "tree"
+        "tree",
+        "关闭",
+        "关闭程序",
+        "关闭应用",
+        "关闭软件",
+        "关闭记事本",
+        "关闭计算器",
+        "杀死进程",
+        "关闭进程",
+        "强制关闭",
+        "终止应用",
+        "kill_process",
+        "stop"
       ],
       "fields": [
         {
@@ -282,7 +460,8 @@
           "intrinsic_type": "Enum",
           "required": true,
           "group": "匹配与目标",
-          "default_type": "String",
+          "default_type": "Enum",
+          "enum_type": "ProcessMatchTargetType",
           "default_value": "ByName",
           "presets": [
             "ByName",
@@ -329,13 +508,65 @@
           "description": "是否同时递归终止该进程派生的所有子进程与进程树"
         }
       ],
-      "output_type": "number"
+      "output_type": "number",
+      "aliases": [
+        "关闭程序",
+        "关闭应用",
+        "关闭软件",
+        "关闭记事本",
+        "关闭计算器",
+        "杀死进程",
+        "结束进程",
+        "终止进程",
+        "关闭进程",
+        "强制关闭",
+        "终止应用",
+        "终止进程树",
+        "清理残留进程",
+        "關閉程式",
+        "關閉應用",
+        "關閉軟體",
+        "殺死行程",
+        "結束行程",
+        "終止行程",
+        "關閉行程",
+        "強制關閉",
+        "結束處理程序",
+        "終止處理程序",
+        "關閉處理程序",
+        "強制結束處理程序",
+        "殺死處理程序",
+        "close app",
+        "close program",
+        "kill process",
+        "terminate process",
+        "end process",
+        "force kill",
+        "terminate process tree",
+        "アプリを閉じる",
+        "プロセス終了",
+        "強制終了",
+        "プロセスツリー終了",
+        "프로그램 닫기",
+        "프로세스 종료",
+        "강제 종료",
+        "프로세스 트리 종료",
+        "prozess beenden",
+        "prozess töten",
+        "anwendung schließen",
+        "erzwingen beenden",
+        "fermer l'application",
+        "arrêter le processus",
+        "forcer la fermeture",
+        "tuer le processus"
+      ]
     },
     {
       "tag": "LaunchFile",
       "display_name": "打开文件/文档 (LaunchFile)",
       "icon": "🚀",
       "platforms": "All",
+      "primary_field": "file",
       "description": "使用操作系统默认关联程序打开指定的文档、表格、图片或脚本",
       "keywords": [
         "system",
@@ -343,7 +574,11 @@
         "launch",
         "open",
         "打开文件",
-        "关联程序"
+        "关联程序",
+        "打开关联文件",
+        "运行文件",
+        "launch_file",
+        "open_file"
       ],
       "fields": [
         {
@@ -358,13 +593,38 @@
           "description": "目标文件的完整路径"
         }
       ],
-      "output_type": "bool"
+      "output_type": "bool",
+      "aliases": [
+        "打开文件",
+        "打开关联文件",
+        "启动文件",
+        "运行文件",
+        "開啟檔案",
+        "開啟關聯檔案",
+        "啟動檔案",
+        "執行檔案",
+        "launch file",
+        "open file",
+        "execute file",
+        "start document",
+        "ファイルを開く",
+        "関連付けで開く",
+        "ドキュメントを開く",
+        "파일 열기",
+        "연결 프로그램으로 열기",
+        "문서 실행",
+        "datei öffnen",
+        "datei ausführen",
+        "ouvrir le fichier",
+        "lancer le fichier"
+      ]
     },
     {
       "tag": "ManageLocalUser",
       "display_name": "本地用户管理 (ManageLocalUser)",
       "icon": "👤",
       "platforms": "All",
+      "requires_admin": true,
       "description": "统一管理操作系统本地用户账户：支持检测用户是否存在(exists)、创建新用户(add)以及删除用户(delete)",
       "keywords": [
         "system",
@@ -377,7 +637,15 @@
         "本地用户",
         "创建用户",
         "删除用户",
-        "用户存在"
+        "用户存在",
+        "本地用户管理",
+        "系统用户",
+        "检测用户",
+        "账户管理",
+        "ManageLocalUser",
+        "user_manager",
+        "useradd",
+        "userdel"
       ],
       "fields": [
         {
@@ -386,7 +654,8 @@
           "intrinsic_type": "Enum",
           "required": true,
           "group": "操作与账户",
-          "default_type": "String",
+          "default_type": "Enum",
+          "enum_type": "LocalUserAction",
           "default_value": "exists",
           "presets": [
             "exists",
@@ -417,7 +686,9 @@
           "group": "凭据与配置",
           "visible_if": {
             "field": "action",
-            "one_of": ["add"]
+            "one_of": [
+              "add"
+            ]
           },
           "default_type": "String",
           "default_value": "",
@@ -443,7 +714,9 @@
           "is_advanced": true,
           "visible_if": {
             "field": "action",
-            "one_of": ["delete"]
+            "one_of": [
+              "delete"
+            ]
           },
           "default_type": "Boolean",
           "default_value": "false",
@@ -454,7 +727,46 @@
           "description": "删除用户时是否同时清理其个人家目录文件（仅在 delete 操作时生效）"
         }
       ],
-      "output_type": "string"
+      "output_type": "string",
+      "aliases": [
+        "本地用户管理",
+        "创建本地用户",
+        "删除本地用户",
+        "检测本地用户",
+        "添加系统用户",
+        "管理电脑用户",
+        "本機使用者管理",
+        "建立本機使用者",
+        "刪除本機使用者",
+        "檢測本機使用者",
+        "新增系統使用者",
+        "manage local user",
+        "create local user",
+        "delete local user",
+        "check user exists",
+        "add system user",
+        "user account manager",
+        "ローカルユーザー管理",
+        "ユーザー作成",
+        "ユーザー削除",
+        "ユーザー存在確認",
+        "アカウント管理",
+        "로컬 사용자 관리",
+        "사용자 생성",
+        "사용자 삭제",
+        "사용자 존재 확인",
+        "계정 관리",
+        "lokale benutzer verwalten",
+        "benutzer erstellen",
+        "benutzer löschen",
+        "benutzer prüfen",
+        "benutzerkonto verwalten",
+        "gérer l'utilisateur local",
+        "créer un utilisateur local",
+        "supprimer l'utilisateur local",
+        "vérifier l'utilisateur",
+        "gestion des utilisateurs"
+      ]
     },
     {
       "tag": "ManageRegistry",
@@ -475,7 +787,11 @@
         "读取注册表",
         "写入注册表",
         "删除注册表",
-        "检查注册表"
+        "检查注册表",
+        "注册表管理",
+        "检测注册表",
+        "ManageRegistry",
+        "regedit"
       ],
       "fields": [
         {
@@ -484,7 +800,8 @@
           "intrinsic_type": "Enum",
           "required": true,
           "group": "注册表路径",
-          "default_type": "String",
+          "default_type": "Enum",
+          "enum_type": "RegistryAction",
           "default_value": "read",
           "presets": [
             "read",
@@ -500,7 +817,8 @@
           "intrinsic_type": "Enum",
           "required": true,
           "group": "注册表路径",
-          "default_type": "String",
+          "default_type": "Enum",
+          "enum_type": "RegistryHive",
           "default_value": "HKEY_CURRENT_USER",
           "presets": [
             "HKEY_CURRENT_USER",
@@ -517,7 +835,8 @@
           "intrinsic_type": "Enum",
           "required": true,
           "group": "注册表路径",
-          "default_type": "String",
+          "default_type": "Enum",
+          "enum_type": "RegistryKeyPath",
           "default_value": "",
           "presets": [
             "Software\\MyApp",
@@ -530,7 +849,8 @@
           "display_name": "值名称 (Value Name)",
           "intrinsic_type": "Enum",
           "group": "键值数据",
-          "default_type": "String",
+          "default_type": "Enum",
+          "enum_type": "RegistryValueName",
           "default_value": "",
           "presets": [
             "",
@@ -546,9 +866,12 @@
           "group": "键值数据",
           "visible_if": {
             "field": "action",
-            "one_of": ["write"]
+            "one_of": [
+              "write"
+            ]
           },
-          "default_type": "String",
+          "default_type": "Enum",
+          "enum_type": "RegistryValueType",
           "default_value": "REG_SZ",
           "presets": [
             "REG_SZ",
@@ -567,7 +890,9 @@
           "group": "键值数据",
           "visible_if": {
             "field": "action",
-            "one_of": ["write"]
+            "one_of": [
+              "write"
+            ]
           },
           "default_type": "String",
           "default_value": "",
@@ -575,7 +900,42 @@
           "description": "写入时的数据内容（字符串、整数或十六进制）"
         }
       ],
-      "output_type": "string"
+      "output_type": "string",
+      "aliases": [
+        "注册表管理",
+        "读取注册表",
+        "写入注册表",
+        "删除注册表",
+        "检测注册表",
+        "修改注册表",
+        "注册表操作",
+        "注冊表管理",
+        "讀取注冊表",
+        "寫入注冊表",
+        "刪除注冊表",
+        "檢測注冊表",
+        "修改注冊表",
+        "manage registry",
+        "read registry",
+        "write registry",
+        "delete registry",
+        "registry exists",
+        "regedit",
+        "レジストリ管理",
+        "レジストリ操作",
+        "レジストリ読み込み",
+        "レジストリ書き込み",
+        "레지스트리 관리",
+        "레지스트리 읽기",
+        "레지스트리 쓰기",
+        "레지스트리 삭제",
+        "registrierung verwalten",
+        "registrierung lesen",
+        "registrierung schreiben",
+        "gérer le registre",
+        "lire le registre",
+        "écrire le registre"
+      ]
     },
     {
       "tag": "ManageService",
@@ -595,7 +955,10 @@
         "启动服务",
         "停止服务",
         "重启服务",
-        "服务状态"
+        "服务状态",
+        "系统服务",
+        "ManageService",
+        "windows_service"
       ],
       "fields": [
         {
@@ -604,7 +967,8 @@
           "intrinsic_type": "Enum",
           "required": true,
           "group": "服务操作",
-          "default_type": "String",
+          "default_type": "Enum",
+          "enum_type": "ServiceAction",
           "default_value": "status",
           "presets": [
             "status",
@@ -620,7 +984,8 @@
           "intrinsic_type": "Enum",
           "required": true,
           "group": "服务操作",
-          "default_type": "String",
+          "default_type": "Enum",
+          "enum_type": "ServiceName",
           "default_value": "",
           "presets": [
             "Spooler",
@@ -644,13 +1009,54 @@
           "description": "等待服务操作完成的超时时间（秒）"
         }
       ],
-      "output_type": "string"
+      "output_type": "string",
+      "aliases": [
+        "服务管理",
+        "查询服务状态",
+        "启动系统服务",
+        "停止系统服务",
+        "重启系统服务",
+        "管理系统服务",
+        "服務管理",
+        "查詢服務狀態",
+        "啟動系統服務",
+        "停止系統服務",
+        "重啟系統服務",
+        "manage service",
+        "service management",
+        "get service status",
+        "start service",
+        "stop service",
+        "restart service",
+        "query service",
+        "サービス管理",
+        "サービス状態取得",
+        "サービス開始",
+        "サービス停止",
+        "サービス再起動",
+        "서비스 관리",
+        "서비스 상태 조회",
+        "서비스 시작",
+        "서비스 중지",
+        "서비스 재시작",
+        "dienst verwalten",
+        "dienststatus abfragen",
+        "dienst starten",
+        "dienst stoppen",
+        "dienst neu starten",
+        "gérer le service",
+        "statut du service",
+        "démarrer le service",
+        "arrêter le service",
+        "redémarrer le service"
+      ]
     },
     {
       "tag": "OpenUrl",
       "display_name": "在默认浏览器中打开网址 (OpenUrl)",
       "icon": "🌐",
       "platforms": "All",
+      "primary_field": "url",
       "description": "使用操作系统默认浏览器打开指定的网页网址 URL",
       "keywords": [
         "system",
@@ -659,7 +1065,12 @@
         "web",
         "打开网址",
         "打开链接",
-        "浏览器"
+        "浏览器",
+        "浏览器打开",
+        "访问网页",
+        "open_url",
+        "browse",
+        "http"
       ],
       "fields": [
         {
@@ -676,7 +1087,36 @@
           "description": "HTTP 或 HTTPS 网页链接地址"
         }
       ],
-      "output_type": "bool"
+      "output_type": "bool",
+      "aliases": [
+        "打开网页",
+        "打开网址",
+        "访问网页",
+        "浏览器访问",
+        "打开链接",
+        "開啟網址",
+        "瀏覽網頁",
+        "開啟瀏覽器",
+        "訪問網站",
+        "開啟連結",
+        "open url",
+        "browse webpage",
+        "visit website",
+        "open browser",
+        "navigate url",
+        "URLを開く",
+        "ブラウザで開く",
+        "ウェブページを開く",
+        "URL 열기",
+        "웹페이지 방문",
+        "브라우저로 열기",
+        "webseite öffnen",
+        "url aufrufen",
+        "im browser öffnen",
+        "ouvrir l'url",
+        "visiter le site web",
+        "ouvrir dans le navigateur"
+      ]
     },
     {
       "tag": "SetEnv",
@@ -689,7 +1129,11 @@
         "env",
         "environment",
         "set",
-        "环境变量"
+        "环境变量",
+        "设置环境变量",
+        "写环境变量",
+        "SetEnv",
+        "set_env"
       ],
       "fields": [
         {
@@ -719,7 +1163,8 @@
           "display_name": "作用域",
           "intrinsic_type": "Enum",
           "group": "变量配置",
-          "default_type": "String",
+          "default_type": "Enum",
+          "enum_type": "EnvScope",
           "default_value": "process",
           "presets": [
             "process",
@@ -729,13 +1174,34 @@
           "description": "作用域"
         }
       ],
-      "output_type": "None"
+      "output_type": "None",
+      "aliases": [
+        "设置环境变量",
+        "写环境变量",
+        "修改环境变量",
+        "配置环境变量",
+        "設置環境變數",
+        "寫入環境變數",
+        "修改環境變數",
+        "set environment variable",
+        "set env",
+        "write env var",
+        "環境変数設定",
+        "環境変数ライト",
+        "환경 변수 설정",
+        "환경 변수 쓰기",
+        "umgebungsvariable setzen",
+        "umgebungsvariable schreiben",
+        "définir la variable d'environnement",
+        "modifier la variable d'environnement"
+      ]
     },
     {
       "tag": "StartProcess",
       "display_name": "启动应用/进程 (StartProcess)",
       "icon": "▶",
       "platforms": "All",
+      "primary_field": "app",
       "description": "在后台创建并启动指定的独立操作系统进程，支持静默隐藏运行、UAC管理员提权及指定账户凭据启动",
       "keywords": [
         "system",
@@ -745,19 +1211,33 @@
         "runas",
         "admin",
         "uac",
+        "打开",
+        "打开程序",
+        "打开应用",
+        "打开软件",
+        "打开记事本",
+        "打开计算器",
         "启动进程",
         "创建进程",
         "提权运行",
-        "管理员运行"
+        "管理员运行",
+        "启动应用",
+        "启动软件",
+        "运行应用",
+        "运行程序",
+        "启动程序",
+        "执行命令",
+        "start_process",
+        "execute"
       ],
       "fields": [
         {
           "name": "app",
           "display_name": "程序路径/命令",
-          "intrinsic_type": "String",
+          "intrinsic_type": "Path",
           "required": true,
           "group": "程序与命令行",
-          "default_type": "String",
+          "default_type": "Path",
           "default_value": "",
           "presets": [],
           "description": "目标可执行文件路径或系统命令"
@@ -842,7 +1322,73 @@
           "description": "附加环境变量配置 (KEY=VALUE)"
         }
       ],
-      "output_type": "number"
+      "output_type": "number",
+      "aliases": [
+        "打开程序",
+        "打开应用",
+        "打开软件",
+        "打开记事本",
+        "打开计算器",
+        "启动应用",
+        "启动软件",
+        "运行应用",
+        "启动新进程",
+        "运行程序",
+        "启动进程",
+        "执行命令",
+        "后台启动程序",
+        "新建进程",
+        "以管理员身份运行",
+        "提权运行",
+        "切换用户运行",
+        "開啟程式",
+        "開啟應用",
+        "開啟軟體",
+        "啟動新行程",
+        "執行程式",
+        "啟動行程",
+        "執行命令",
+        "背景執行程式",
+        "新建行程",
+        "以管理員身分執行",
+        "open app",
+        "open program",
+        "launch app",
+        "open application",
+        "start process",
+        "launch process",
+        "spawn process",
+        "run process",
+        "execute command",
+        "run program",
+        "run as administrator",
+        "runas",
+        "アプリを開く",
+        "プログラムを開く",
+        "プロセス起動",
+        "プロセス開始",
+        "プログラム実行",
+        "コマンド実行",
+        "新規プロセス",
+        "管理者として実行",
+        "프로그램 열기",
+        "앱 열기",
+        "프로세스 시작",
+        "프로그램 실행",
+        "명령어 실행",
+        "새 프로세스",
+        "관리자 권한으로 실행",
+        "prozess starten",
+        "programm ausführen",
+        "befehl ausführen",
+        "prozess ausführen",
+        "als administrator ausführen",
+        "démarrer le processus",
+        "lancer le processus",
+        "exécuter le programme",
+        "exécuter la commande",
+        "exécuter en tant qu'administrateur"
+      ]
     },
     {
       "tag": "SuspendSystem",
@@ -860,7 +1406,13 @@
         "关机",
         "重启",
         "休眠",
-        "锁屏"
+        "锁屏",
+        "电脑关机",
+        "系统休眠",
+        "电脑重启",
+        "系统待机",
+        "suspend_system",
+        "reboot"
       ],
       "fields": [
         {
@@ -869,7 +1421,8 @@
           "intrinsic_type": "Enum",
           "required": true,
           "group": "电源模式",
-          "default_type": "String",
+          "default_type": "Enum",
+          "enum_type": "SystemPowerAction",
           "default_value": "Sleep",
           "presets": [
             "Sleep",
@@ -881,7 +1434,60 @@
           "description": "操作模式：Sleep(睡眠), Hibernate(休眠), Lock(锁屏), Restart(重启), Shutdown(关机)"
         }
       ],
-      "output_type": "bool"
+      "output_type": "bool",
+      "aliases": [
+        "关机",
+        "电脑关机",
+        "计算机休眠",
+        "系统重启",
+        "电脑重启",
+        "注销当前用户",
+        "系统睡眠",
+        "锁定屏幕",
+        "电源管理",
+        "電腦關機",
+        "關閉電腦",
+        "系統休眠",
+        "電腦重新啟動",
+        "登出使用者",
+        "鎖定螢幕",
+        "電源控制",
+        "shutdown computer",
+        "reboot system",
+        "restart pc",
+        "hibernate pc",
+        "sleep pc",
+        "log off user",
+        "lock screen",
+        "power control",
+        "シャットダウン",
+        "PCの電源を切る",
+        "システム再起動",
+        "休止状態",
+        "スリープ",
+        "ログオフ",
+        "画面ロック",
+        "컴퓨터 종료",
+        "시스템 재부팅",
+        "컴퓨터 다시 시작",
+        "최대 절전 모드",
+        "절전 모드",
+        "로그아웃",
+        "화면 잠금",
+        "computer herunterfahren",
+        "pc ausschalten",
+        "system neu starten",
+        "ruhezustand",
+        "energie sparen",
+        "abmelden",
+        "bildschirm sperren",
+        "éteindre l'ordinateur",
+        "redémarrer le système",
+        "mise en veille prolongée",
+        "mettre en veille",
+        "déconnexion",
+        "verrouiller l'écran"
+      ]
     },
     {
       "tag": "WaitForProcess",
@@ -896,7 +1502,10 @@
         "timeout",
         "等待进程",
         "等待退出",
-        "等待启动"
+        "等待启动",
+        "等待进程结束",
+        "等待程序启动",
+        "wait_for_process"
       ],
       "fields": [
         {
@@ -919,7 +1528,8 @@
           "intrinsic_type": "Enum",
           "required": true,
           "group": "等待模式",
-          "default_type": "String",
+          "default_type": "Enum",
+          "enum_type": "ProcessWaitType",
           "default_value": "WaitForExit",
           "presets": [
             "WaitForExit",
@@ -943,7 +1553,271 @@
           "description": "超时时间(秒)，0 表示无限等待"
         }
       ],
-      "output_type": "bool"
+      "output_type": "bool",
+      "aliases": [
+        "等待进程结束",
+        "等待程序启动",
+        "等待进程退出",
+        "同步等待进程",
+        "等待行程結束",
+        "等待程式啟動",
+        "等待行程退出",
+        "wait for process",
+        "wait process exit",
+        "wait process start",
+        "sync process",
+        "プロセス終了待機",
+        "プロセス起動待機",
+        "프로세스 종료 대기",
+        "프로그램 시작 대기",
+        "auf prozess warten",
+        "prozessende abwarten",
+        "attendre le processus",
+        "attendre la fin du processus"
+      ]
+    },
+    {
+      "tag": "MessageBox",
+      "display_name": "消息框",
+      "icon": "💬",
+      "platforms": "All",
+      "description": "在屏幕上弹出一个系统原生模态对话框，显示自定义消息内容，并阻塞流程直到操作员点击按钮确认或关闭，返回所选按钮代码",
+      "keywords": [
+        "message",
+        "box",
+        "alert",
+        "dialog",
+        "消息框",
+        "弹窗",
+        "提示框",
+        "对话框",
+        "MessageBox",
+        "popup"
+      ],
+      "fields": [
+        {
+          "name": "caption",
+          "display_name": "弹窗标题",
+          "intrinsic_type": "String",
+          "required": true,
+          "group": "弹窗内容",
+          "default_type": "String",
+          "default_value": "提示",
+          "presets": [
+            "提示",
+            "警告",
+            "确认"
+          ],
+          "description": "对话框标题栏文本 (变量名: caption)"
+        },
+        {
+          "name": "text",
+          "display_name": "提示内容",
+          "intrinsic_type": "String",
+          "required": true,
+          "group": "弹窗内容",
+          "default_type": "String",
+          "default_value": "操作完成",
+          "presets": [],
+          "description": "对话框消息正文内容，支持多行文本 (变量名: text)"
+        },
+        {
+          "name": "button_type",
+          "display_name": "按钮组合",
+          "intrinsic_type": "Enum",
+          "group": "按钮样式",
+          "default_type": "Enum",
+          "enum_type": "MessageBoxButtonType",
+          "default_value": "OK",
+          "presets": [
+            "OK",
+            "OKCANCEL",
+            "ABORTRETRYIGNORE",
+            "YESNOCANCEL",
+            "YESNO",
+            "RETRYCANCEL"
+          ],
+          "description": "按钮组合样式 (变量名: button_type)"
+        }
+      ],
+      "output_type": "number",
+      "output_variables": [
+        {
+          "name": "last_message_result",
+          "type": "number",
+          "description": "用户点击的对话框按钮返回值代码"
+        }
+      ],
+      "aliases": [
+        "消息框",
+        "弹窗提示",
+        "系统弹窗",
+        "提示对话框",
+        "警告弹窗",
+        "确认对话框",
+        "訊息框",
+        "彈窗提示",
+        "系統彈窗",
+        "提示對話框",
+        "警告彈窗",
+        "確認對話框",
+        "message box",
+        "dialog popup",
+        "show alert",
+        "user prompt",
+        "system popup",
+        "メッセージボックス",
+        "ダイアログ表示",
+        "ポップアップ提示",
+        "確認ダイアログ",
+        "메시지 상자",
+        "팝업 대화상자",
+        "알림창",
+        "확인 대화상자",
+        "nachrichtenbox",
+        "dialogfenster anzeigen",
+        "hinweis-popup",
+        "boîte de dialogue",
+        "fenêtre de message",
+        "afficher alerte"
+      ]
+    },
+    {
+      "tag": "NotifyMessage",
+      "display_name": "消息通知",
+      "icon": "🔔",
+      "platforms": "All",
+      "description": "在操作系统桌面弹出原生 Toast 气泡消息通知，引起用户注意或报告后台任务执行状态",
+      "keywords": [
+        "notify",
+        "notification",
+        "toast",
+        "message",
+        "消息通知",
+        "气泡通知",
+        "通知",
+        "系统通知",
+        "横幅通知",
+        "NotifyMessage"
+      ],
+      "fields": [
+        {
+          "name": "title",
+          "display_name": "通知标题",
+          "intrinsic_type": "String",
+          "required": true,
+          "group": "通知内容",
+          "default_type": "String",
+          "default_value": "提示",
+          "presets": [
+            "提示",
+            "警告",
+            "执行完成"
+          ],
+          "description": "通知对话框的标题内容 (变量名: title)"
+        },
+        {
+          "name": "body",
+          "display_name": "通知内容",
+          "intrinsic_type": "String",
+          "required": true,
+          "group": "通知内容",
+          "default_type": "String",
+          "default_value": "",
+          "presets": [],
+          "description": "通知的主体详细说明文字 (变量名: body)"
+        },
+        {
+          "name": "app_name",
+          "display_name": "应用名称",
+          "intrinsic_type": "Enum",
+          "group": "样式与图示",
+          "default_type": "Enum",
+          "enum_type": "NotificationAppName",
+          "default_value": "小友+",
+          "presets": [
+            "小友+"
+          ],
+          "description": "来源应用标识名称 (变量名: app_name)"
+        },
+        {
+          "name": "icon",
+          "display_name": "通知图标",
+          "intrinsic_type": "Enum",
+          "group": "样式与图示",
+          "default_type": "Enum",
+          "enum_type": "NotificationIcon",
+          "default_value": "info",
+          "presets": [
+            "info",
+            "warning",
+            "error"
+          ],
+          "description": "预设图标名称或本地图片路径 (变量名: icon)"
+        },
+        {
+          "name": "timeout",
+          "display_name": "停留时长(毫秒)",
+          "intrinsic_type": "Integer",
+          "group": "停留时长",
+          "default_type": "Number",
+          "default_value": "5000",
+          "presets": [
+            "3000",
+            "5000",
+            "10000",
+            "0"
+          ],
+          "description": "通知展示持续时间，0 表示常驻通知中心 (变量名: timeout)"
+        },
+        {
+          "name": "sound",
+          "display_name": "提示音",
+          "intrinsic_type": "Enum",
+          "group": "样式与图示",
+          "default_type": "Enum",
+          "enum_type": "NotificationSound",
+          "default_value": "default",
+          "presets": [
+            "default",
+            "silent"
+          ],
+          "description": "通知声音设置（default 默认音效，silent 静音） (变量名: sound)"
+        }
+      ],
+      "output_type": "bool",
+      "output_variables": [
+        {
+          "name": "last_notify_status",
+          "type": "boolean",
+          "description": "通知是否成功提交至系统通知中心"
+        }
+      ],
+      "aliases": [
+        "系统通知",
+        "发送通知",
+        "桌面通知",
+        "气泡提示",
+        "消息通知",
+        "系統通知",
+        "發送通知",
+        "氣泡提示",
+        "訊息通知",
+        "notify message",
+        "system notification",
+        "toast notification",
+        "desktop alert",
+        "システム通知",
+        "デスクトップ通知",
+        "トースト通知",
+        "시스템 알림",
+        "데스크톱 알림",
+        "토스트 알림",
+        "systembenachrichtigung",
+        "toast-benachrichtigung",
+        "notification système",
+        "alerte de bureau"
+      ]
     }
   ]
 }
