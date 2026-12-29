@@ -1,6 +1,6 @@
 # ⚙️ 系统与软件进程管理套件 (System & Process Management Suite)
 
-[![Plugin Version](https://img.shields.io/badge/version-0.57.0-blue.svg)](manifest.json)
+[![Plugin Version](https://img.shields.io/badge/version-0.57.1-blue.svg)](manifest.json)
 [![Group](https://img.shields.io/badge/group-System-slate.svg)](#)
 [![Platform](https://img.shields.io/badge/platform-All-green.svg)](#)
 [![License](https://img.shields.io/badge/license-Freeware-brightgreen.svg)](#)

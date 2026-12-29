@@ -1,7 +1,7 @@
 {
   "plugin_id": "xy_system",
   "name": "系统与软件进程管理 (System & Process)",
-  "version": "0.57.0",
+  "version": "0.57.1",
   "group": "System",
   "group_icon": "⚙",
   "description": "提供启动与关闭软件、读写剪贴板、检测系统运行状态、高精度延时等待与电脑关机休眠等功能",
